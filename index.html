@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For You ❤️</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    color: white;
+
+    background:
+      linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+      url('love.jpg') no-repeat center center/cover;
+}
+
+.container {
+    margin-top: 120px;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 3em;
+}
+
+p {
+    font-size: 1.2em;
+    width: 85%;
+    margin: auto;
+    line-height: 1.6;
+}
+
+.buttons {
+    margin-top: 30px;
+}
+
+.buttons button {
+    margin: 10px;
+    padding: 15px 25px;
+    font-size: 1.1em;
+    border-radius: 25px;
+    border: none;
+    cursor: pointer;
+}
+
+#noBtn {
+    position: relative;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Hey ❤️</h1>
+
+    <p>
+        hi,i know you aren’t in a good mood today but i’m still taking a risk. whatever happened in the past,i know meri galti thi,i messed up and and i still feel really very very guilty for that and i never thought ki merko itna affect hoga breakup se, i know ki terko phele lagta tha ki I wasn’t serious abt you and itna involved nahi tha but trust me i was even though i didn’t show it,expressive nahi tha but dheere dheere hogya and trust me i love you more than you can ever imagine,even more than anyone else in the whole world, I know how you would be feeling right now and that  you still think long distance won’t work but trust me if we try,it will.i’d give up anything and everything just to be with you again,you don’t even know how much I miss our talks,hearing you laugh,seeing you smile,hearing you yap abt the most random things but most of all I miss you,all versions of you.
+i love you and always will.
+        I know I made mistakes, and I truly regret them.
+        But what I feel for you has always been real.
+
+        I don’t want to lose us.
+        I just want one more chance to make things right. 
+    </p>
+
+    <h2>Will you give us another chance? </h2>
+
+    <div class="buttons">
+        <button onclick="yesClicked()">Yes ❤️</button>
+        <button id="noBtn">No 💔</button>
+    </div>
+</div>
+
+<script>
+// YES BUTTON
+function yesClicked() {
+    alert("i love you (click on the poll on instagram story)) ");
+}
+
+// NO BUTTON RUNS AWAY
+const noBtn = document.getElementById("noBtn");
+
+noBtn.addEventListener("mouseover", function () {
+    const x = Math.random() * window.innerWidth - 100;
+    const y = Math.random() * window.innerHeight - 100;
+
+    noBtn.style.position = "absolute";
+    noBtn.style.left = x + "px";
+    noBtn.style.top = y + "px";
+});
+</script>
+
+</body>
+</html>
